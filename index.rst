@@ -4,9 +4,10 @@
 
 
    docs/1.产品介绍
-   docs/2.产品安装
-   docs/3. KidsBlock安装
+   docs/2. KidsBlock安装
+   docs/3.产品安装
    docs/4.项目教程
+   docs/5.常见故障排除
 
 
 
